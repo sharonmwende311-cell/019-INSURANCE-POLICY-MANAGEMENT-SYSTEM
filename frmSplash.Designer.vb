@@ -60,7 +60,7 @@ Partial Class frmSplash
         ' 
         Label1.AutoSize = True
         Label1.BackColor = Color.White
-        Label1.Font = New Font("Segoe UI", 26.0F)
+        Label1.Font = New Font("Segoe UI", 26F)
         Label1.ForeColor = Color.Firebrick
         Label1.Location = New Point(241, 94)
         Label1.Name = "Label1"
@@ -71,7 +71,7 @@ Partial Class frmSplash
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Font = New Font("Segoe UI", 11.0F)
+        Label2.Font = New Font("Segoe UI", 11F)
         Label2.ForeColor = Color.DimGray
         Label2.Location = New Point(241, 155)
         Label2.Name = "Label2"
@@ -91,7 +91,7 @@ Partial Class frmSplash
         ' lblDots
         ' 
         lblDots.AutoSize = True
-        lblDots.Font = New Font("Segoe UI", 14.0F)
+        lblDots.Font = New Font("Segoe UI", 14F)
         lblDots.ForeColor = Color.Firebrick
         lblDots.Location = New Point(530, 290)
         lblDots.Name = "lblDots"
@@ -102,7 +102,7 @@ Partial Class frmSplash
         ' lblCheck
         ' 
         lblCheck.AutoSize = True
-        lblCheck.Font = New Font("Segoe UI", 40.0F)
+        lblCheck.Font = New Font("Segoe UI", 40F)
         lblCheck.ForeColor = Color.ForestGreen
         lblCheck.Location = New Point(430, 190)
         lblCheck.Name = "lblCheck"
@@ -114,7 +114,7 @@ Partial Class frmSplash
         ' lblWelcome
         ' 
         lblWelcome.AutoSize = True
-        lblWelcome.Font = New Font("Segoe UI", 13.0F)
+        lblWelcome.Font = New Font("Segoe UI", 13F)
         lblWelcome.ForeColor = Color.ForestGreen
         lblWelcome.Location = New Point(300, 260)
         lblWelcome.Name = "lblWelcome"
@@ -126,7 +126,7 @@ Partial Class frmSplash
         ' lblVersion
         ' 
         lblVersion.AutoSize = True
-        lblVersion.Font = New Font("Segoe UI", 9.0F)
+        lblVersion.Font = New Font("Segoe UI", 9F)
         lblVersion.Location = New Point(20, 440)
         lblVersion.Name = "lblVersion"
         lblVersion.Size = New Size(72, 15)
@@ -136,7 +136,7 @@ Partial Class frmSplash
         ' lbCopyright
         ' 
         lbCopyright.AutoSize = True
-        lbCopyright.Font = New Font("Segoe UI", 9.0F)
+        lbCopyright.Font = New Font("Segoe UI", 9F)
         lbCopyright.Location = New Point(580, 440)
         lbCopyright.Name = "lbCopyright"
         lbCopyright.Size = New Size(272, 15)
@@ -157,7 +157,7 @@ Partial Class frmSplash
         ' 
         ' frmSplash
         ' 
-        AutoScaleDimensions = New SizeF(8.0F, 20.0F)
+        AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         AutoSize = True
         BackColor = Color.White
@@ -173,7 +173,7 @@ Partial Class frmSplash
         Controls.Add(Label1)
         Controls.Add(pnlBottomAccent)
         Controls.Add(pn1TopAccent)
-        Font = New Font("Segoe UI", 11.0F)
+        Font = New Font("Segoe UI", 11F)
         ForeColor = Color.DimGray
         FormBorderStyle = FormBorderStyle.None
         Location = New Point(245, 155)

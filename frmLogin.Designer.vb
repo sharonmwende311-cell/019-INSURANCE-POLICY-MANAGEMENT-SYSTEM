@@ -34,7 +34,7 @@ Partial Class frmLogin
         ' 
         ' lblTitle
         ' 
-        lblTitle.Font = New Font("Segoe UI", 14.0F)
+        lblTitle.Font = New Font("Segoe UI", 14F)
         lblTitle.ForeColor = Color.Firebrick
         lblTitle.Location = New Point(157, 40)
         lblTitle.Name = "lblTitle"
@@ -94,7 +94,7 @@ Partial Class frmLogin
         btnLogin.Cursor = Cursors.Hand
         btnLogin.FlatAppearance.BorderSize = 0
         btnLogin.FlatStyle = FlatStyle.Flat
-        btnLogin.Font = New Font("Segoe UI", 10.0F)
+        btnLogin.Font = New Font("Segoe UI", 10F)
         btnLogin.ForeColor = Color.Maroon
         btnLogin.Location = New Point(344, 264)
         btnLogin.Name = "btnLogin"
@@ -113,9 +113,9 @@ Partial Class frmLogin
         ' 
         ' frmLogin
         ' 
-        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(534, 411)
+        ClientSize = New Size(924, 411)
         Controls.Add(lblStatus)
         Controls.Add(btnLogin)
         Controls.Add(txtPassword)
