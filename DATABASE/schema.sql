@@ -31,11 +31,16 @@ CREATE TABLE `claim_approvals` (
   `decision` varchar(30) NOT NULL,
   `remarks` text,
   `reviewed_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+
   PRIMARY KEY (`approval_id`),
-  KEY `claim_id` (`claim_id`),
+  UNIQUE KEY `uq_claim_reviewer` (`claim_id`, `reviewed_by`),
   KEY `reviewed_by` (`reviewed_by`),
-  CONSTRAINT `claim_approvals_ibfk_1` FOREIGN KEY (`claim_id`) REFERENCES `claims` (`claim_id`),
-  CONSTRAINT `claim_approvals_ibfk_2` FOREIGN KEY (`reviewed_by`) REFERENCES `users` (`user_id`)
+
+  CONSTRAINT `claim_approvals_ibfk_1`
+    FOREIGN KEY (`claim_id`) REFERENCES `claims` (`claim_id`),
+
+  CONSTRAINT `claim_approvals_ibfk_2`
+    FOREIGN KEY (`reviewed_by`) REFERENCES `users` (`user_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
